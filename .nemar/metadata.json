@@ -1,0 +1,99 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Santamaria,Lorena": {
+      "orcid": "0000-0002-4876-8348"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6973571",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.nlm.2020.107206",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s42003-024-05947-7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2021.02.16.431530",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1101/2022.03.29.486197",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21203/rs.3.rs-2982884/v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001363",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001363",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Memory reactivation in slow wave sleep enhances relational learning",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "32.27 GB (34 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Sleep EEG recordings from 16 healthy volunteers undergoing targeted memory reactivation (TMR) during slow wave sleep. Sounds were presented during up-going or down-going slow oscillation phases, using experimental sounds (heard before) and control sounds (novel). The dataset is a BIDS conversion of a Zenodo release and supports research on memory reactivation and relational learning during sleep.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers at 500 Hz during sleep. Auditory TMR stimulation was delivered in two conditions (up-going or down-going slow oscillation) with two sound types (experimental and control), coded by trigger values in the event markers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep, Slow-Wave",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000077310"
+    },
+    {
+      "term": "targeted memory reactivation"
+    },
+    {
+      "term": "relational learning"
+    },
+    {
+      "term": "slow oscillations"
+    },
+    {
+      "term": "Memory Consolidation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069077"
+    }
+  ],
+  "source_hash": "f479446c18e17e926f44eb62eddc8c86ce615b58bf3437424588db802f2f7c1a"
+}
