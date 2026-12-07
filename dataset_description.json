@@ -1,5 +1,5 @@
 {
-  "Name": "Memory reactivation in slow wave sleep enhances relational learning",
+  "Name": "Raw overnight sleep EEG with closed-loop targeted memory reactivation (16 participants)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -13,13 +13,12 @@
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1016/j.nlm.2020.107206",
-    "https://zenodo.org/record/6973571",
     "https://doi.org/10.1038/s42003-024-05947-7",
-    "https://doi.org/10.1101/2021.02.16.431530",
-    "https://doi.org/10.1101/2022.03.29.486197",
-    "https://doi.org/10.21203/rs.3.rs-2982884/v1"
+    "https://doi.org/10.5281/zenodo.6973571"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "EthicsApprovals": [
+    "The experiment was approved by the School of Psychology Ethics Committee at Cardiff University."
+  ],
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the source record (Santamaria, 2022, 'Memory reactivation in slow wave sleep enhances relational learning', Zenodo, doi:10.5281/zenodo.6973571) and the associated publication (Santamaria et al., 2024, Communications Biology, doi:10.1038/s42003-024-05947-7)."
 }

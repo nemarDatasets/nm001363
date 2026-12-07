@@ -1,3 +1,9 @@
+1.0.2 2026-12-07
+  - Unified the task label to task-sleep for all 16 recordings: the v1.0.1 labels reproduced upstream recorder filename suffixes (seven labels for the single overnight closed-loop TMR sleep recording per participant). Each participant has exactly one recording and the suffixes repeat across participants, so no run or acq entity was added. File contents and deposited signal files are preserved; only BIDS file names and the references to them in headers, marker files, EEG sidecars and scans files were updated.
+  - Corrected the associated publication and ethics citation to Santamaria et al. 2024, Communications Biology (doi:10.1038/s42003-024-05947-7), whose Data availability statement names this record (doi:10.5281/zenodo.6973571); added its verbatim EthicsApprovals statement and removed the citation to a different article.
+  - Stated in the README that this deposit holds 16 of the 20 analysed participants and that the source does not explain the four absences; gave the descriptive Name above while citing the exact upstream title and versioned DOI in the README and SourceDatasets.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-07
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
