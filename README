@@ -1,0 +1,48 @@
+# Memory reactivation in slow wave sleep enhances relational learning
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Memory reactivation in slow wave sleep enhances relational learning. This deposit contains 16 participant(s); 16 EEG recording(s); task(s): cltmrsleep0001, sleep, sleep0000, sleep0001, sleep0002, sleep2, sleepsdcard. Source record: https://zenodo.org/record/6973571.
+EEG raw files in Brain Product format (3 files per participant). Sleep EEG recordings from healthy volunters under TMR stimulation. Two conditions: up-going slow oscillation stimulation / down-going oscillation stimulations Two type of sounds: experimental (they hear them before) and control (completely new) Triggers: 100-112 up experimental sounds / >112 up control sounds / 1-12 down experimetal sounds / 12-100 down control Please cite: "Memory reactivation in slow wave sleep enhances relational learning" ( https://doi.org/10.1101/2022.03.29.486197 )
+
+This BIDS dataset contains 16 recordings (16 BrainVision) from 16 subject labels, 123.4 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Santamaria,Lorena. "Memory reactivation in slow wave sleep enhances relational learning". https://zenodo.org/record/6973571. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Memory reactivation in slow wave sleep enhances relational learning, https://doi.org/10.5281/zenodo.6973571 (CC-BY-4.0), retrieved 2026-12-07.
+Associated publication: https://doi.org/10.1016/j.nlm.2020.107206
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 16 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 16 of the 16 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
+- The free-text `[Comment]` block of the BrainVision headers (amplifier set-up and impedance table, which the NEMAR identifier screen flags as possible names) was emptied (the `[Comment]` section header is kept, its text is removed) in all 16 headers; channel table, markers and data are unchanged.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 16 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+In 2 BrainVision header/marker file(s) the upstream record names a data or marker file that is not in the deposit (the files carry a different name); the text reference was pointed at the file of the same name stem. No signal byte was changed.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-07)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 16 participant(s); 16 EEG recording(s); task(s): cltmrsleep0001, sleep, sleep0000, sleep0001, sleep0002, sleep2, sleepsdcard; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Ethics
+
+No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
