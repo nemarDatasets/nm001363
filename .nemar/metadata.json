@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Memory reactivation in slow wave sleep enhances relational learning",
-  "description": "Raw overnight sleep EEG recordings (64 channels, BrainVision, 500 Hz) from 16 healthy volunteers who received targeted memory reactivation (TMR) sounds during slow wave sleep. Stimulation was delivered at up-going and down-going slow-oscillation phases, using experimental sounds heard before sleep and new control sounds. The recordings accompany a study on how memory reactivation during sleep enhances relational learning. The stimulus conditions are coded in the event markers of each recording.",
-  "methods_description": "Continuous overnight 64-channel EEG, including EMG and EOG channels, was recorded at 500 Hz in BrainVision format during closed-loop TMR. Sounds were presented at slow-oscillation phases, and the stimulus conditions are coded in the event markers. The BIDS conversion did not filter, re-reference, resample or epoch the signals.",
+  "description": "Raw overnight sleep EEG (BrainVision, 500 Hz, 64 channels) from 16 healthy volunteers who received targeted memory reactivation (TMR) sounds during slow wave sleep. Stimuli were presented at up-going and down-going slow-oscillation phases, using experimental sounds heard before sleep and new control sounds. The conditions are coded in the stimulus markers. The dataset is a BIDS conversion of a Zenodo record and contains 16 of the 20 participants analysed in the associated publication on relational learning.",
+  "methods_description": "Continuous overnight EEG was recorded with BrainVision at 500 Hz. Each recording has 64 channels typed EEG, including the channels named L_EMG, R_EMG, L_EOG_DOWN and R_EOG_UP. Three recordings (sub-10, sub-21 and sub-27) also have three additional MISC channels (x_dir, y_dir, z_dir). Closed-loop TMR sounds were delivered during slow wave sleep. The stimulus markers code the phase condition (up or down) and the sound type (experimental or control).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,21 +16,19 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "targeted memory reactivation"
+      "term": "sleep"
     },
     {
       "term": "slow wave sleep"
     },
     {
-      "term": "slow oscillations"
+      "term": "targeted memory reactivation"
     },
     {
       "term": "relational learning"
+    },
+    {
+      "term": "memory consolidation"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a2f2503e184f655bb34c9f262d19d9b52c16472011085891dfdc79b8fdfe72ac"
+  "source_hash": "586e7d847c57878f31f1263471fbf91f19984eadadb2fb84bc544d0bac8d1fd3"
 }
