@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "Raw overnight sleep EEG with closed-loop targeted memory reactivation (16 participants)",
+  "title": "Memory reactivation in slow wave sleep enhances relational learning",
   "description": "Raw overnight sleep EEG (BrainVision, 500 Hz) from 16 healthy volunteers, recorded during closed-loop targeted memory reactivation (TMR) in slow wave sleep. Each recording has 64 EEG-typed channels, including EMG and EOG channels. Three recordings (sub-10, sub-21, sub-27) also have three additional MISC channels (x_dir, y_dir, z_dir). Sounds were presented at up-going or down-going slow-oscillation phases, using experimental sounds heard before sleep and new control sounds. Conditions are coded in the stimulus markers of each recording. The signal data are unfiltered and unmodified, converted to BIDS from a Zenodo deposit; only the marker file timestamps were replaced and the header comment blocks emptied. The associated publication analysed 20 participants, and this dataset contains 16 of them.",
   "methods_description": "Overnight EEG was recorded with BrainVision at 500 Hz, with 64 channels including EMG and EOG. Sounds were delivered during sleep in a closed-loop design, targeting up-going or down-going slow-oscillation phases. Experimental and control sounds are distinguished by stimulus marker codes. The BIDS conversion did not filter, re-reference, resample or epoch the signals.",
   "license": "CC-BY-4.0",

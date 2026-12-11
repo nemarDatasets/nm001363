@@ -1,13 +1,15 @@
-# Raw overnight sleep EEG with closed-loop targeted memory reactivation (16 participants)
+# Memory reactivation in slow wave sleep enhances relational learning
 
 ## What this dataset is
+
+**Scope of this NEMAR copy:** the title above is the title of the source Zenodo record (https://doi.org/10.5281/zenodo.6973571, version v1, CC-BY-4.0). This copy contains exactly what that record holds: 16 raw overnight sleep EEG recordings (one per participant, BrainVision, 123.38 h). It is not the full study cohort: the associated publication analysed 20 of 30 enrolled participants, and recordings for four of the 20 analysed participants are not in the record (see Participants and recordings).
 
 Raw EEG (BrainVision, 500 Hz) from 16 healthy volunteers. Each volunteer has one continuous overnight sleep recording in this deposit, made while targeted memory reactivation (TMR) sounds were presented during sleep. The source record describes two stimulation conditions (up-going and down-going slow-oscillation phases) and two sound types (experimental sounds heard before sleep and completely new control sounds); both are coded inside each recording by its stimulus markers, not by separate files. The recordings are raw as deposited: the BIDS conversion did not filter, re-reference, resample or epoch the signals.
 
 ## Source
 
 - Source title: Memory reactivation in slow wave sleep enhances relational learning
-- Source record: Santamaria, Lorena (2022). Zenodo, https://doi.org/10.5281/zenodo.6973571 (the versioned record converted here; the record's only creator is Santamaria, Lorena, Cardiff University).
+- Source record: Santamaria, Lorena (2022). Zenodo, version v1, https://doi.org/10.5281/zenodo.6973571 (the versioned record converted here; the record's only creator is Santamaria, Lorena, Cardiff University).
 - Licence of the source record: Creative Commons Attribution 4.0 International (CC-BY-4.0). This dataset is distributed under the same licence (`CC-BY-4.0` in `dataset_description.json` and the `License` field).
 - Publication: Santamaria, L., Kashif, I., McGinley, N., & Lewis, P. A. (2024). Memory reactivation in slow wave sleep enhances relational learning in humans. Communications Biology. https://doi.org/10.1038/s42003-024-05947-7 . The article's Data availability statement names the source record (`Raw data are available at 10.5281/zenodo.6973571`), and the ethics approval quoted below is taken verbatim from that article. An earlier citation to a different article that does not describe this record has been removed in v1.0.2.
 

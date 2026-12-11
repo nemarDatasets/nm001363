@@ -1,3 +1,9 @@
+1.0.3 2026-12-11
+  - Metadata-only revision answering NEMAR review UID 223119: Name in dataset_description.json, the README heading and the NEMAR metadata title now use the exact published source dataset title from Zenodo record 10.5281/zenodo.6973571 (version v1), replacing the descriptive title set in 1.0.2.
+  - README keeps the description of the 16-recording subset and adds a scope paragraph distinguishing the exact Zenodo record (16 recordings) from the full study cohort (20 analysed of 30 enrolled). Version v1 added to SourceDatasets; source DOI and CC-BY-4.0 licence unchanged.
+  - Added .gitattributes so JSON, TSV, HTML, VHDR, VMRK, Markdown, README and CHANGES stay in regular Git. No recordings or sidecars changed.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-07
   - Unified the task label to task-sleep for all 16 recordings: the v1.0.1 labels reproduced upstream recorder filename suffixes (seven labels for the single overnight closed-loop TMR sleep recording per participant). Each participant has exactly one recording and the suffixes repeat across participants, so no run or acq entity was added. File contents and deposited signal files are preserved; only BIDS file names and the references to them in headers, marker files, EEG sidecars and scans files were updated.
   - Corrected the associated publication and ethics citation to Santamaria et al. 2024, Communications Biology (doi:10.1038/s42003-024-05947-7), whose Data availability statement names this record (doi:10.5281/zenodo.6973571); added its verbatim EthicsApprovals statement and removed the citation to a different article.
@@ -14,4 +20,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-07
-  - NEMAR BIDS conversion of Memory reactivation in slow wave sleep enhances relational learning (DOI 10.5281/zenodo.6973571): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Memory reactivation in slow wave sleep enhances relational learning (DOI 10.5281/zenodo.6973571): recordings converted with unmodified signal samples.
