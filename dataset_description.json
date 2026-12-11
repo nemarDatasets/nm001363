@@ -21,5 +21,6 @@
     "The experiment was approved by the School of Psychology Ethics Committee at Cardiff University."
   ],
   "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the source record (Santamaria, 2022, 'Memory reactivation in slow wave sleep enhances relational learning', Zenodo, doi:10.5281/zenodo.6973571) and the associated publication (Santamaria et al., 2024, Communications Biology, doi:10.1038/s42003-024-05947-7)."
+  "HowToAcknowledge": "Please cite the source record (Santamaria, 2022, 'Memory reactivation in slow wave sleep enhances relational learning', Zenodo, doi:10.5281/zenodo.6973571) and the associated publication (Santamaria et al., 2024, Communications Biology, doi:10.1038/s42003-024-05947-7).",
+  "DatasetDOI": "10.82901/nemar.nm001363"
 }
